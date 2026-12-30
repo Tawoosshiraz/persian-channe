@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="beIN SPORTS XTRA 480" group-title="Qatar Sports",beIN SPORTS XTRA 480
+https://bein-xtra-bein.amagi.tv/playlistR480p.m3u8
+#EXTINF:-1 tvg-name="beIN XTRA Espanol 480" group-title="Qatar Sports",beIN XTRA Espanol 480
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol480.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera Arabic 540" group-title="Qatar Sports",Al Jazeera Arabic 540
+https://live-hls-apps-aja-fa.getaj.net/AJA/03.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera English 480" group-title="Qatar Sports",Al Jazeera English 480
+https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8
