@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Toros 360" group-title="Toros",Toros 360
+https://raw.githubusercontent.com/Tawoosshiraz/persian-channe/main/toros-360.m3u8
+#EXTINF:-1 tvg-name="Toros 720" group-title="Toros",Toros 720
+https://raw.githubusercontent.com/Tawoosshiraz/persian-channe/main/toros-720.m3u8
+#EXTINF:-1 tvg-name="Canal Extremadura 360" group-title="Toros",Canal Extremadura 360
+https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/360p_800kbps_25fps_aac_128k.m3u8

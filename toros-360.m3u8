@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_aud",LANGUAGE="es",NAME="Spanish",AUTOSELECT=YES,DEFAULT=YES,CHANNELS="2",URI="https://cdn-canalextremadura.watchity.net/fast1/master-group_aud_en.m3u8%3Bsession=fast1"
+#EXT-X-STREAM-INF:BANDWIDTH=471661,RESOLUTION=640x360,CODECS="avc1.64001E,mp4a.40.2",AUDIO="group_aud"
+https://cdn-canalextremadura.watchity.net/fast1/master471661.m3u8%3Bsession=fast1
