@@ -1,8 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="INTRAVEL 540" group-title="City Cams",INTRAVEL 540
-https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/540p/index.m3u8
+#EXTINF:-1 tvg-name="Discover Pakistan 360" group-title="City Cams",Discover Pakistan 360
+https://livecdn.live247stream.com/discoverpakistan/web/discoverpakistan/stream3/chunks.m3u8
 #EXTINF:-1 tvg-name="Journy 576" group-title="City Cams",Journy 576
 https://d3s3a5c7f101eb.cloudfront.net/playlist_1024x576.m3u8
+#EXTINF:-1 tvg-name="Palm Beaches TV 540" group-title="City Cams",Palm Beaches TV 540
+https://live.feed.thepalmbeaches.tv/index540p/partial.m3u8
 #EXTINF:-1 tvg-name="London - Abbey Road" group-title="City Cams",London - Abbey Road
 #EXTVLCOPT:http-referrer=https://www.earthcam.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
@@ -15,11 +17,3 @@ https://videos-3.earthcam.com/fecnetwork/4089.flv/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.earthcam.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
 https://videos3.earthcam.com/fecnetwork/10874.flv/playlist.m3u8
-#EXTINF:-1 tvg-name="New York - Times Square Street" group-title="City Cams",New York - Times Square Street
-#EXTVLCOPT:http-referrer=https://www.earthcam.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
-https://videos3.earthcam.com/fecnetwork/9974.flv/playlist.m3u8
-#EXTINF:-1 tvg-name="New York - Midtown Skyline" group-title="City Cams",New York - Midtown Skyline
-#EXTVLCOPT:http-referrer=https://www.earthcam.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
-https://videos3.earthcam.com/fecnetwork/13903.flv/playlist.m3u8
