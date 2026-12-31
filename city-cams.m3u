@@ -1,31 +1,25 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Venice - Grand Canal" group-title="City Cams",Venice - Grand Canal
-https://hd-auth.skylinewebcams.com/live.m3u8?a=tqd3pt3tab1rooj4qt87i5q4dg
-#EXTINF:-1 tvg-name="Venice - Piazza San Marco" group-title="City Cams",Venice - Piazza San Marco
-https://hd-auth.skylinewebcams.com/live.m3u8?a=skv2o8843ci37fdemh99vaiit4
-#EXTINF:-1 tvg-name="Rome - Trevi Fountain" group-title="City Cams",Rome - Trevi Fountain
-https://hd-auth.skylinewebcams.com/live.m3u8?a=puit8sqoe0l2sga3gmu640pndi
-#EXTINF:-1 tvg-name="Rome - Colosseum" group-title="City Cams",Rome - Colosseum
-https://hd-auth.skylinewebcams.com/live.m3u8?a=cdqh2b2vrtr7lu6unrom3u12ho
-#EXTINF:-1 tvg-name="Florence - Ponte Vecchio" group-title="City Cams",Florence - Ponte Vecchio
-https://hd-auth.skylinewebcams.com/live.m3u8?a=9rdjaoth4nst2jojdldofujon4
-#EXTINF:-1 tvg-name="Paris - Eiffel Tower" group-title="City Cams",Paris - Eiffel Tower
-https://hd-auth.skylinewebcams.com/live.m3u8?a=ceb2gb2soiiieu164ki48m691j
-#EXTINF:-1 tvg-name="Madrid - Puerta del Sol" group-title="City Cams",Madrid - Puerta del Sol
-https://hd-auth.skylinewebcams.com/live.m3u8?a=57rcncfoo9gdegqef7n5a4ovit
-#EXTINF:-1 tvg-name="Prague" group-title="City Cams",Prague
-https://hd-auth.skylinewebcams.com/live.m3u8?a=r2sqc9i90qm16lpti9c3ughj2s
-#EXTINF:-1 tvg-name="Athens - Parliament" group-title="City Cams",Athens - Parliament
-https://hd-auth.skylinewebcams.com/live.m3u8?a=75ebjej9l27lit3ftfftnvcmfh
-#EXTINF:-1 tvg-name="Santorini" group-title="City Cams",Santorini
-https://hd-auth.skylinewebcams.com/live.m3u8?a=9qsmb9dflintsia29df499af0c
-#EXTINF:-1 tvg-name="Sydney" group-title="City Cams",Sydney
-https://hd-auth.skylinewebcams.com/live.m3u8?a=erp4viliqgdnrd3101nvdka73j
-#EXTINF:-1 tvg-name="Shanghai Skyline" group-title="City Cams",Shanghai Skyline
-https://hd-auth.skylinewebcams.com/live.m3u8?a=2qip35tbe683epam8ovg6iok1h
-#EXTINF:-1 tvg-name="New York - Times Square" group-title="City Cams",New York - Times Square
-https://hd-auth.skylinewebcams.com/live.m3u8?a=9gem9te1kpopos664crrgtnfvt
-#EXTINF:-1 tvg-name="Las Vegas" group-title="City Cams",Las Vegas
-https://hd-auth.skylinewebcams.com/live.m3u8?a=u68lh8jv7f5g8k2ka2uhp5fin3
-#EXTINF:-1 tvg-name="Cappadocia" group-title="City Cams",Cappadocia
-https://hd-auth.skylinewebcams.com/live.m3u8?a=dthvhu81dfk4dqab4vb96ho923
+#EXTINF:-1 tvg-name="INTRAVEL 540" group-title="City Cams",INTRAVEL 540
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/540p/index.m3u8
+#EXTINF:-1 tvg-name="Journy 576" group-title="City Cams",Journy 576
+https://d3s3a5c7f101eb.cloudfront.net/playlist_1024x576.m3u8
+#EXTINF:-1 tvg-name="London - Abbey Road" group-title="City Cams",London - Abbey Road
+#EXTVLCOPT:http-referrer=https://www.earthcam.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
+https://videos3.earthcam.com/fecnetwork/AbbeyRoadHD1.flv/playlist.m3u8
+#EXTINF:-1 tvg-name="New York - Statue of Liberty" group-title="City Cams",New York - Statue of Liberty
+#EXTVLCOPT:http-referrer=https://www.earthcam.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
+https://videos-3.earthcam.com/fecnetwork/4089.flv/playlist.m3u8
+#EXTINF:-1 tvg-name="New York - Manhattan" group-title="City Cams",New York - Manhattan
+#EXTVLCOPT:http-referrer=https://www.earthcam.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
+https://videos3.earthcam.com/fecnetwork/10874.flv/playlist.m3u8
+#EXTINF:-1 tvg-name="New York - Times Square Street" group-title="City Cams",New York - Times Square Street
+#EXTVLCOPT:http-referrer=https://www.earthcam.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
+https://videos3.earthcam.com/fecnetwork/9974.flv/playlist.m3u8
+#EXTINF:-1 tvg-name="New York - Midtown Skyline" group-title="City Cams",New York - Midtown Skyline
+#EXTVLCOPT:http-referrer=https://www.earthcam.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15
+https://videos3.earthcam.com/fecnetwork/13903.flv/playlist.m3u8
