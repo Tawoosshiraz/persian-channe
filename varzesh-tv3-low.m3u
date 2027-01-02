@@ -1,8 +1,10 @@
 #EXTM3U
 #EXTINF:-1,Varzesh 480
-https://live-aburayhan1112.telewebion.ir/ek/varzesh/live/480p/index.m3u8
+https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/480p/index.m3u8
 #EXTINF:-1,Varzesh 720
-https://live-aburayhan1112.telewebion.ir/ek/varzesh/live/720p/index.m3u8
+https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/720p/index.m3u8
+#EXTINF:-1,Varzesh 480 NCDN
+https://ncdn.telewebion.ir/varzesh/live/480p/index.m3u8
 #EXTINF:-1,TV3 480
 https://live-aburayhan1112.telewebion.ir/ek/tv3/live/480p/index.m3u8
 #EXTINF:-1,TV3 720
