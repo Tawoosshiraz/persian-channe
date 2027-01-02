@@ -1,8 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Varzesh 480" group-title="Varzesh-TV3",Varzesh 480
-https://live-aburayhan1112.telewebion.ir/ek/varzesh/live/480p/index.m3u8
+https://live-aburayhan1101.telewebion.ir/ek/varzesh/live/480p/index.m3u8
 #EXTINF:-1 tvg-name="Varzesh 720" group-title="Varzesh-TV3",Varzesh 720
-https://live-aburayhan1112.telewebion.ir/ek/varzesh/live/720p/index.m3u8
+https://live-aburayhan1101.telewebion.ir/ek/varzesh/live/720p/index.m3u8
+#EXTINF:-1 tvg-name="Varzesh 480 Backup" group-title="Varzesh-TV3",Varzesh 480 Backup
+https://live-aburayhan1108.telewebion.ir/ek/varzesh/live/480p/index.m3u8
+#EXTINF:-1 tvg-name="Varzesh 480 NCDN" group-title="Varzesh-TV3",Varzesh 480 NCDN
+https://ncdn.telewebion.ir/varzesh/live/480p/index.m3u8
 #EXTINF:-1 tvg-name="TV3 480" group-title="Varzesh-TV3",TV3 480
 https://live-aburayhan1112.telewebion.ir/ek/tv3/live/480p/index.m3u8
 #EXTINF:-1 tvg-name="TV3 720" group-title="Varzesh-TV3",TV3 720
